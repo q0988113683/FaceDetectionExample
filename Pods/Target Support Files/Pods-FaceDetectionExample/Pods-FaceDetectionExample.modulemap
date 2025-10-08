@@ -1,0 +1,6 @@
+framework module Pods_FaceDetectionExample {
+  umbrella header "Pods-FaceDetectionExample-umbrella.h"
+
+  export *
+  module * { export * }
+}

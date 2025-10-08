@@ -1,0 +1,2 @@
+${PODS_ROOT}/Target Support Files/Pods-FaceDetectionExample-FaceDetectionExampleUITests/Pods-FaceDetectionExample-FaceDetectionExampleUITests-resources.sh
+${PODS_CONFIGURATION_BUILD_DIR}/MLKitFaceDetection/GoogleMVFaceDetectorResources.bundle

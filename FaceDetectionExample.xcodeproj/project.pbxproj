@@ -1,0 +1,799 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1F8F001F3E11410DBA3F1785 /* Pods_FaceDetectionExampleTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = BDD7553D8DD524070CE7E3BF /* Pods_FaceDetectionExampleTests.framework */; };
+		71F2A10F035C55090074D6FC /* Pods_FaceDetectionExample_FaceDetectionExampleUITests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = AB7CDF318414A80DF162C8DD /* Pods_FaceDetectionExample_FaceDetectionExampleUITests.framework */; };
+		88F8E8B672D003032ADE3E9E /* Pods_FaceDetectionExample.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FE9856E1E6F249249D286460 /* Pods_FaceDetectionExample.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		125CD3BE2E922AA100B0094C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 125CD3A82E922A9F00B0094C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 125CD3AF2E922A9F00B0094C;
+			remoteInfo = FaceDetectionExample;
+		};
+		125CD3C82E922AA100B0094C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 125CD3A82E922A9F00B0094C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 125CD3AF2E922A9F00B0094C;
+			remoteInfo = FaceDetectionExample;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		125CD3B02E922A9F00B0094C /* FaceDetectionExample.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FaceDetectionExample.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		125CD3BD2E922AA100B0094C /* FaceDetectionExampleTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FaceDetectionExampleTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		125CD3C72E922AA100B0094C /* FaceDetectionExampleUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FaceDetectionExampleUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		378AD638E96943D9BDE4AB35 /* Pods-FaceDetectionExample-FaceDetectionExampleUITests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-FaceDetectionExample-FaceDetectionExampleUITests.debug.xcconfig"; path = "Target Support Files/Pods-FaceDetectionExample-FaceDetectionExampleUITests/Pods-FaceDetectionExample-FaceDetectionExampleUITests.debug.xcconfig"; sourceTree = "<group>"; };
+		46645B6C92CD86FDD9770B4C /* Pods-FaceDetectionExample-FaceDetectionExampleUITests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-FaceDetectionExample-FaceDetectionExampleUITests.release.xcconfig"; path = "Target Support Files/Pods-FaceDetectionExample-FaceDetectionExampleUITests/Pods-FaceDetectionExample-FaceDetectionExampleUITests.release.xcconfig"; sourceTree = "<group>"; };
+		4B210391E65D7DD199869AD2 /* Pods-FaceDetectionExample.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-FaceDetectionExample.release.xcconfig"; path = "Target Support Files/Pods-FaceDetectionExample/Pods-FaceDetectionExample.release.xcconfig"; sourceTree = "<group>"; };
+		6F756F7A036A8C1ABF4F52EE /* Pods-FaceDetectionExampleTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-FaceDetectionExampleTests.release.xcconfig"; path = "Target Support Files/Pods-FaceDetectionExampleTests/Pods-FaceDetectionExampleTests.release.xcconfig"; sourceTree = "<group>"; };
+		9E95EDB353EBFACFDAE0FC25 /* Pods-FaceDetectionExample.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-FaceDetectionExample.debug.xcconfig"; path = "Target Support Files/Pods-FaceDetectionExample/Pods-FaceDetectionExample.debug.xcconfig"; sourceTree = "<group>"; };
+		AB7CDF318414A80DF162C8DD /* Pods_FaceDetectionExample_FaceDetectionExampleUITests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_FaceDetectionExample_FaceDetectionExampleUITests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		BDD7553D8DD524070CE7E3BF /* Pods_FaceDetectionExampleTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_FaceDetectionExampleTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		E235544C3897490E14194C2C /* Pods-FaceDetectionExampleTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-FaceDetectionExampleTests.debug.xcconfig"; path = "Target Support Files/Pods-FaceDetectionExampleTests/Pods-FaceDetectionExampleTests.debug.xcconfig"; sourceTree = "<group>"; };
+		FE9856E1E6F249249D286460 /* Pods_FaceDetectionExample.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_FaceDetectionExample.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		120BDFB72E936E9A00F3A2A1 /* Exceptions for "FaceDetectionExample" folder in "FaceDetectionExample" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 125CD3AF2E922A9F00B0094C /* FaceDetectionExample */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		125CD3B22E922A9F00B0094C /* FaceDetectionExample */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				120BDFB72E936E9A00F3A2A1 /* Exceptions for "FaceDetectionExample" folder in "FaceDetectionExample" target */,
+			);
+			path = FaceDetectionExample;
+			sourceTree = "<group>";
+		};
+		125CD3C02E922AA100B0094C /* FaceDetectionExampleTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = FaceDetectionExampleTests;
+			sourceTree = "<group>";
+		};
+		125CD3CA2E922AA100B0094C /* FaceDetectionExampleUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = FaceDetectionExampleUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		125CD3AD2E922A9F00B0094C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				88F8E8B672D003032ADE3E9E /* Pods_FaceDetectionExample.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		125CD3BA2E922AA100B0094C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1F8F001F3E11410DBA3F1785 /* Pods_FaceDetectionExampleTests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		125CD3C42E922AA100B0094C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				71F2A10F035C55090074D6FC /* Pods_FaceDetectionExample_FaceDetectionExampleUITests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		125CD3A72E922A9F00B0094C = {
+			isa = PBXGroup;
+			children = (
+				125CD3B22E922A9F00B0094C /* FaceDetectionExample */,
+				125CD3C02E922AA100B0094C /* FaceDetectionExampleTests */,
+				125CD3CA2E922AA100B0094C /* FaceDetectionExampleUITests */,
+				125CD3B12E922A9F00B0094C /* Products */,
+				3FBDCB24884E5D7D484E2874 /* Pods */,
+				A7C589222C183FE82F00084B /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		125CD3B12E922A9F00B0094C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				125CD3B02E922A9F00B0094C /* FaceDetectionExample.app */,
+				125CD3BD2E922AA100B0094C /* FaceDetectionExampleTests.xctest */,
+				125CD3C72E922AA100B0094C /* FaceDetectionExampleUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		3FBDCB24884E5D7D484E2874 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				9E95EDB353EBFACFDAE0FC25 /* Pods-FaceDetectionExample.debug.xcconfig */,
+				4B210391E65D7DD199869AD2 /* Pods-FaceDetectionExample.release.xcconfig */,
+				378AD638E96943D9BDE4AB35 /* Pods-FaceDetectionExample-FaceDetectionExampleUITests.debug.xcconfig */,
+				46645B6C92CD86FDD9770B4C /* Pods-FaceDetectionExample-FaceDetectionExampleUITests.release.xcconfig */,
+				E235544C3897490E14194C2C /* Pods-FaceDetectionExampleTests.debug.xcconfig */,
+				6F756F7A036A8C1ABF4F52EE /* Pods-FaceDetectionExampleTests.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		A7C589222C183FE82F00084B /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				FE9856E1E6F249249D286460 /* Pods_FaceDetectionExample.framework */,
+				AB7CDF318414A80DF162C8DD /* Pods_FaceDetectionExample_FaceDetectionExampleUITests.framework */,
+				BDD7553D8DD524070CE7E3BF /* Pods_FaceDetectionExampleTests.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		125CD3AF2E922A9F00B0094C /* FaceDetectionExample */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 125CD3D12E922AA100B0094C /* Build configuration list for PBXNativeTarget "FaceDetectionExample" */;
+			buildPhases = (
+				4B636EE0962B223DACD27DE0 /* [CP] Check Pods Manifest.lock */,
+				125CD3AC2E922A9F00B0094C /* Sources */,
+				125CD3AD2E922A9F00B0094C /* Frameworks */,
+				125CD3AE2E922A9F00B0094C /* Resources */,
+				D4BAD42126D86270960BDAB2 /* [CP] Embed Pods Frameworks */,
+				A417EC30FD826302E4007B0F /* [CP] Copy Pods Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				125CD3B22E922A9F00B0094C /* FaceDetectionExample */,
+			);
+			name = FaceDetectionExample;
+			productName = FaceDetectionExample;
+			productReference = 125CD3B02E922A9F00B0094C /* FaceDetectionExample.app */;
+			productType = "com.apple.product-type.application";
+		};
+		125CD3BC2E922AA100B0094C /* FaceDetectionExampleTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 125CD3D42E922AA100B0094C /* Build configuration list for PBXNativeTarget "FaceDetectionExampleTests" */;
+			buildPhases = (
+				6ECF48676371EC02A7516CFA /* [CP] Check Pods Manifest.lock */,
+				125CD3B92E922AA100B0094C /* Sources */,
+				125CD3BA2E922AA100B0094C /* Frameworks */,
+				125CD3BB2E922AA100B0094C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				125CD3BF2E922AA100B0094C /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				125CD3C02E922AA100B0094C /* FaceDetectionExampleTests */,
+			);
+			name = FaceDetectionExampleTests;
+			productName = FaceDetectionExampleTests;
+			productReference = 125CD3BD2E922AA100B0094C /* FaceDetectionExampleTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		125CD3C62E922AA100B0094C /* FaceDetectionExampleUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 125CD3D72E922AA100B0094C /* Build configuration list for PBXNativeTarget "FaceDetectionExampleUITests" */;
+			buildPhases = (
+				92074DD4C69E99D9739C142D /* [CP] Check Pods Manifest.lock */,
+				125CD3C32E922AA100B0094C /* Sources */,
+				125CD3C42E922AA100B0094C /* Frameworks */,
+				125CD3C52E922AA100B0094C /* Resources */,
+				9ECDE3E5EFDD71EF700F1EB3 /* [CP] Embed Pods Frameworks */,
+				629BAA7CF77C9C90FF877955 /* [CP] Copy Pods Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				125CD3C92E922AA100B0094C /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				125CD3CA2E922AA100B0094C /* FaceDetectionExampleUITests */,
+			);
+			name = FaceDetectionExampleUITests;
+			productName = FaceDetectionExampleUITests;
+			productReference = 125CD3C72E922AA100B0094C /* FaceDetectionExampleUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		125CD3A82E922A9F00B0094C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					125CD3AF2E922A9F00B0094C = {
+						CreatedOnToolsVersion = 26.0;
+					};
+					125CD3BC2E922AA100B0094C = {
+						CreatedOnToolsVersion = 26.0;
+						TestTargetID = 125CD3AF2E922A9F00B0094C;
+					};
+					125CD3C62E922AA100B0094C = {
+						CreatedOnToolsVersion = 26.0;
+						TestTargetID = 125CD3AF2E922A9F00B0094C;
+					};
+				};
+			};
+			buildConfigurationList = 125CD3AB2E922A9F00B0094C /* Build configuration list for PBXProject "FaceDetectionExample" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 125CD3A72E922A9F00B0094C;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 125CD3B12E922A9F00B0094C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				125CD3AF2E922A9F00B0094C /* FaceDetectionExample */,
+				125CD3BC2E922AA100B0094C /* FaceDetectionExampleTests */,
+				125CD3C62E922AA100B0094C /* FaceDetectionExampleUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		125CD3AE2E922A9F00B0094C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		125CD3BB2E922AA100B0094C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		125CD3C52E922AA100B0094C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		4B636EE0962B223DACD27DE0 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-FaceDetectionExample-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		629BAA7CF77C9C90FF877955 /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-FaceDetectionExample-FaceDetectionExampleUITests/Pods-FaceDetectionExample-FaceDetectionExampleUITests-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-FaceDetectionExample-FaceDetectionExampleUITests/Pods-FaceDetectionExample-FaceDetectionExampleUITests-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-FaceDetectionExample-FaceDetectionExampleUITests/Pods-FaceDetectionExample-FaceDetectionExampleUITests-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		6ECF48676371EC02A7516CFA /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-FaceDetectionExampleTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		92074DD4C69E99D9739C142D /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-FaceDetectionExample-FaceDetectionExampleUITests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		9ECDE3E5EFDD71EF700F1EB3 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-FaceDetectionExample-FaceDetectionExampleUITests/Pods-FaceDetectionExample-FaceDetectionExampleUITests-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-FaceDetectionExample-FaceDetectionExampleUITests/Pods-FaceDetectionExample-FaceDetectionExampleUITests-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-FaceDetectionExample-FaceDetectionExampleUITests/Pods-FaceDetectionExample-FaceDetectionExampleUITests-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		A417EC30FD826302E4007B0F /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-FaceDetectionExample/Pods-FaceDetectionExample-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-FaceDetectionExample/Pods-FaceDetectionExample-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-FaceDetectionExample/Pods-FaceDetectionExample-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		D4BAD42126D86270960BDAB2 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-FaceDetectionExample/Pods-FaceDetectionExample-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-FaceDetectionExample/Pods-FaceDetectionExample-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-FaceDetectionExample/Pods-FaceDetectionExample-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		125CD3AC2E922A9F00B0094C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		125CD3B92E922AA100B0094C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		125CD3C32E922AA100B0094C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		125CD3BF2E922AA100B0094C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 125CD3AF2E922A9F00B0094C /* FaceDetectionExample */;
+			targetProxy = 125CD3BE2E922AA100B0094C /* PBXContainerItemProxy */;
+		};
+		125CD3C92E922AA100B0094C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 125CD3AF2E922A9F00B0094C /* FaceDetectionExample */;
+			targetProxy = 125CD3C82E922AA100B0094C /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		125CD3CF2E922AA100B0094C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		125CD3D02E922AA100B0094C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		125CD3D22E922AA100B0094C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 9E95EDB353EBFACFDAE0FC25 /* Pods-FaceDetectionExample.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 7QAS5EJPC9;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = FaceDetectionExample/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "需要使用相機以進行臉部導引驗證";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.polo.project.FaceDetectionExample;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		125CD3D32E922AA100B0094C /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 4B210391E65D7DD199869AD2 /* Pods-FaceDetectionExample.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 7QAS5EJPC9;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = FaceDetectionExample/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "需要使用相機以進行臉部導引驗證";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.polo.project.FaceDetectionExample;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		125CD3D52E922AA100B0094C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E235544C3897490E14194C2C /* Pods-FaceDetectionExampleTests.debug.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.polo.project.FaceDetectionExampleTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FaceDetectionExample.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/FaceDetectionExample";
+			};
+			name = Debug;
+		};
+		125CD3D62E922AA100B0094C /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6F756F7A036A8C1ABF4F52EE /* Pods-FaceDetectionExampleTests.release.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.polo.project.FaceDetectionExampleTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FaceDetectionExample.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/FaceDetectionExample";
+			};
+			name = Release;
+		};
+		125CD3D82E922AA100B0094C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 378AD638E96943D9BDE4AB35 /* Pods-FaceDetectionExample-FaceDetectionExampleUITests.debug.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.polo.project.FaceDetectionExampleUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = FaceDetectionExample;
+			};
+			name = Debug;
+		};
+		125CD3D92E922AA100B0094C /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 46645B6C92CD86FDD9770B4C /* Pods-FaceDetectionExample-FaceDetectionExampleUITests.release.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.polo.project.FaceDetectionExampleUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = FaceDetectionExample;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		125CD3AB2E922A9F00B0094C /* Build configuration list for PBXProject "FaceDetectionExample" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				125CD3CF2E922AA100B0094C /* Debug */,
+				125CD3D02E922AA100B0094C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		125CD3D12E922AA100B0094C /* Build configuration list for PBXNativeTarget "FaceDetectionExample" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				125CD3D22E922AA100B0094C /* Debug */,
+				125CD3D32E922AA100B0094C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		125CD3D42E922AA100B0094C /* Build configuration list for PBXNativeTarget "FaceDetectionExampleTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				125CD3D52E922AA100B0094C /* Debug */,
+				125CD3D62E922AA100B0094C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		125CD3D72E922AA100B0094C /* Build configuration list for PBXNativeTarget "FaceDetectionExampleUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				125CD3D82E922AA100B0094C /* Debug */,
+				125CD3D92E922AA100B0094C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 125CD3A82E922A9F00B0094C /* Project object */;
+}

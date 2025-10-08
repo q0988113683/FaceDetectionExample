@@ -1,0 +1,5 @@
+#import <Foundation/Foundation.h>
+@interface PodsDummy_Pods_FaceDetectionExample_FaceDetectionExampleUITests : NSObject
+@end
+@implementation PodsDummy_Pods_FaceDetectionExample_FaceDetectionExampleUITests
+@end

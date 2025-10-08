@@ -1,0 +1,28 @@
+//
+//  CameraPreviewView.swift
+//  FaceDetectionExample
+//
+//  Created by Polo on 2025/10/5.
+//
+
+
+import SwiftUI
+import AVFoundation
+
+struct CameraPreviewView: UIViewRepresentable {
+  final class PreviewView: UIView {
+    override class var layerClass: AnyClass { AVCaptureVideoPreviewLayer.self }
+    var videoPreviewLayer: AVCaptureVideoPreviewLayer { layer as! AVCaptureVideoPreviewLayer }
+  }
+
+  let session: AVCaptureSession
+
+  func makeUIView(context: Context) -> PreviewView {
+    let v = PreviewView()
+    v.videoPreviewLayer.session = session
+    v.videoPreviewLayer.videoGravity = .resizeAspectFill
+    return v
+  }
+
+  func updateUIView(_ uiView: PreviewView, context: Context) { }
+}
